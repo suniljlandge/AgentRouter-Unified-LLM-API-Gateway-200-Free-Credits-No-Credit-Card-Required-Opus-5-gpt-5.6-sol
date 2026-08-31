@@ -1,5 +1,5 @@
-# AgentRouter: The Definitive Developer Guide
-### Unified LLM API Gateway · $200 Free Credits · Zero Subscription Lock-in · No Credit Card Required
+# AgentRouter Unified LLM API Gateway · $200 Free Credits · Zero Subscription Lock-in · No Credit Card Required
+## The Definitive Developer Guide
 
 > **TL;DR** — AgentRouter is a non-profit, OpenAI-compatible API gateway that aggregates Claude, GPT, Gemini, DeepSeek, and 30+ other models behind a single endpoint. New users get **$200 in free credits** via referral — no credit card required. Ideal for developers who want model flexibility without juggling five subscriptions.
 
@@ -1207,6 +1207,7 @@ Once you've confirmed the platform works for your needs, retrieve your personal 
 | Problem | Likely Cause | Solution |
 |---|---|---|
 | `401 Unauthorized` | Wrong API key or missing `Bearer` prefix | Verify key at console; ensure header is `Authorization: Bearer sk-...` |
+| `402 Budget pool quota has been exhausted. Please ask an administrator to increase the limit or select another budget pool.`| today's quota has been exhausted but you can use your remaining Credit next day.
 | `404 Not Found` | Wrong base URL | Use `https://agentrouter.org/v1` (with `/v1`) |
 | `model not found` error | Incorrect model identifier string | Check AgentRouter docs for exact model ID; try `gpt-4o` or `claude-sonnet-4-5-20250929` |
 | Credits showing `$0` | Standard signup used instead of referral | Contact support with account email |
@@ -1251,3 +1252,4 @@ Start there.
 ---
 
 *Last updated: April 2026 · Model pricing and availability subject to change — verify current rates in the AgentRouter console.*
+*Last updated: August 2026 · API Error: 402 Budget pool quota has been exhausted. Please ask an administrator to increase the limit or select another budget pool. (todays quota has been exhausted but you can use your remaining Credit next day.)
