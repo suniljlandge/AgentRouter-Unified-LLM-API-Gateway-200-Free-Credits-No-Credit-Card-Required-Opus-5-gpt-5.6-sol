@@ -1,5 +1,5 @@
 # AgentRouter: The Definitive Developer Guide
-### Unified LLM API Gateway · $200 Free Credits · Zero Subscription Lock-in
+### Unified LLM API Gateway · $200 Free Credits · Zero Subscription Lock-in · No Credit Card Required
 
 > **TL;DR** — AgentRouter is a non-profit, OpenAI-compatible API gateway that aggregates Claude, GPT, Gemini, DeepSeek, and 30+ other models behind a single endpoint. New users get **$200 in free credits** via referral — no credit card required. Ideal for developers who want model flexibility without juggling five subscriptions.
 
